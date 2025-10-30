@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title><%= shopName %> - Our Shops</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <h1>Welcome to <%= shopName %> Shop</h1>
+    <p>We sell all sorts of drinks. Here are our locations and their managers:</p>
+
+    <div class="shop-grid">
+      <% shops.forEach(shop => { %>
+        <div class="shop-card">
+          <h2><%= shop.location %></h2>
+          <p><strong>Manager:</strong> <%= shop.manager %></p>
+          <p><strong>Address:</strong> <%= shop.address %></p>
+        </div>
+      <% }) %>
+    </div>
+
+    <a href="/">← Back to Home</a>
+  </body>
+</html>

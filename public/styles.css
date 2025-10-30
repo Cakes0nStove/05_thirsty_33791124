@@ -1,0 +1,148 @@
+/* Global page style */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(to right, #f0f8ff, #dbeafe);
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+/* Header styles */
+h1 {
+  color: #0a3d62;
+  font-size: 3rem;
+  margin-top: 40px;
+  text-shadow: 2px 2px #b3cde0;
+}
+
+h2 {
+  color: #007b5e;
+  font-size: 1.8rem;
+  margin-bottom: 25px;
+}
+
+/* Product list styling */
+ul {
+  list-style-type: none;
+  padding: 0;
+  display: inline-block;
+  text-align: left;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  padding: 20px 40px;
+}
+
+li {
+  color: #ff4757;
+  font-size: 20px;
+  margin: 10px 0;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Hover effect for list items */
+li:hover {
+  color: #2f3542;
+  transform: scale(1.05);
+  cursor: pointer;
+}
+/* --- Shop grid styling for About page --- */
+.shop-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.shop-card {
+  background-color: #ffffff;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.shop-card h2 {
+  color: #0a3d62;
+  margin-bottom: 10px;
+}
+
+.shop-card p {
+  color: #333;
+  font-size: 1rem;
+  margin: 5px 0;
+}
+
+/* Hover effect for cards */
+.shop-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* Back link styling */
+a {
+  display: inline-block;
+  margin-top: 30px;
+  color: #007bff;
+  text-decoration: none;
+  font-weight: bold;
+}
+a:hover {
+  text-decoration: underline;
+}
+/* --- Survey form styling --- */
+.survey-form {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 25px;
+  width: 60%;
+  margin: 40px auto;
+  text-align: left;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.survey-form input[type="text"],
+.survey-form input[type="email"] {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.survey-form input[type="radio"],
+.survey-form input[type="checkbox"] {
+  margin-right: 6px;
+}
+
+.survey-form button {
+  margin-top: 15px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.survey-form button:hover {
+  background-color: #0056b3;
+}
+
+.results-box {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 25px;
+  width: 50%;
+  margin: 40px auto;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+.results-box p {
+  font-size: 1.1rem;
+  margin: 8px 0;
+}
